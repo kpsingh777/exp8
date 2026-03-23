@@ -1,0 +1,4 @@
+2026/03/10-15:07:48.698 5e94 Reusing MANIFEST C:\Users\majes\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db/MANIFEST-000001
+2026/03/10-15:07:48.699 5e94 Recovering log #3
+2026/03/10-15:07:48.699 5e94 (ignoring error) C:\Users\majes\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db/000003.log: dropping 425 bytes; Corruption: checksum mismatch
+2026/03/10-15:07:48.700 5e94 Reusing old log C:\Users\majes\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db/000003.log 
